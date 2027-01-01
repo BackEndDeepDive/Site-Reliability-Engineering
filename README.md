@@ -20,11 +20,13 @@ Deep Dive into Site Reliability Engineering, 2nd Edition
   - [Ch.2 The Value of Reliability](day_01/README.md#chapter-2-the-value-of-reliability)
 
 #### day2
-- **Part II. Sociotechnical Foundations**
 - **정리**
   - [Ch.3 Trends in Production](day_02/README.md#chapter-3-trends-in-production)
 
 #### day3
+- **[Part II. Sociotechnical Foundations](day_03/README.md#part-2-sociotechnical-foundations)**
+- **정리**
+  - [Ch.4 The Cultural Context of SRE](day_03/README.md#chapter-4-the-cultural-context-of-sre)
 
 #### day4
 - **Part III. Situational Awareness and Continuous Preparedness**

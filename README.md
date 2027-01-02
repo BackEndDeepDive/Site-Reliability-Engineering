@@ -29,9 +29,11 @@ Deep Dive into Site Reliability Engineering, 2nd Edition
   - [Ch.4 The Cultural Context of SRE](day_03/README.md#chapter-4-the-cultural-context-of-sre)
 
 #### day4
-- **Part III. Situational Awareness and Continuous Preparedness**
+- **정리**
+  - [Ch.5 SRE Hiring, Training, and Career Management](day_04/README.md#chapter-5-sre-hiring-training-and-career-management)
 
 #### day5
+- **Part III. Situational Awareness and Continuous Preparedness**
 
 #### day6
 - **Part IV. Infrastructure Design**

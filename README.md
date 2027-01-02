@@ -38,6 +38,8 @@ Deep Dive into Site Reliability Engineering, 2nd Edition
 - **Part III. Situational Awareness and Continuous Preparedness**
 
 #### day6
+- **정리**
+  - [Ch.7 SRE Engagement Models](day_06/README.md#chapter-7-sre-engagement-models)
 - **Part IV. Infrastructure Design**
 
 #### day7

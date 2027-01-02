@@ -33,6 +33,8 @@ Deep Dive into Site Reliability Engineering, 2nd Edition
   - [Ch.5 SRE Hiring, Training, and Career Management](day_04/README.md#chapter-5-sre-hiring-training-and-career-management)
 
 #### day5
+- **정리**
+  - [Ch.6 Organizational Structures for SRE](day_05/README.md#chapter-6-organizational-structures-for-sre)
 - **Part III. Situational Awareness and Continuous Preparedness**
 
 #### day6
